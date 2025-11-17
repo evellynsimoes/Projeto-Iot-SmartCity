@@ -1,0 +1,248 @@
+body {
+    background-color: rgb(224, 224, 224);
+    font-family: 'Poppins', sans-serif;
+}
+
+.conteudoGrafico {
+    padding-top: 5rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding-bottom: 5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo img {
+    width: 4rem;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15rem;
+}
+
+
+.titulo p {
+    color: rgb(109, 109, 109);
+}
+
+.botaoInformativo button {
+    background-color: white;
+    color: rgb(100, 100, 100);
+    padding: 1rem;
+    width: 15rem;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardsMenores {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.nivelAtual {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+    height: 20rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+}
+
+.nivelAtual:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease-in-out;
+}
+
+.nivelAtualHeader {
+    display: flex;
+    align-items: center;
+    gap: 10rem;
+}
+
+.nivelAtualHeader button {
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 6rem;
+    background-color: rgba(0, 229, 255, 0.125);
+    color: rgb(0, 229, 255);
+    border: none;
+}
+
+.tituloNivel {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tituloNivel img {
+    width: 1rem;
+}
+
+.numeroNivel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.numeroNivel h2 {
+    color: rgb(0, 229, 255);
+    font-size: 4rem;
+}
+
+.numeroNivel p {
+    color: rgb(100, 100, 100);
+}
+
+.barra {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e5e5;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progressoPreenchido {
+    height: 100%;
+    background-color: rgb(0, 229, 255);
+    border-radius: 50px;
+    transition: width 0.4s ease;
+}
+
+.barraProgresso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.numeros {
+    display: flex;
+    gap: 6rem;
+    font-size: 1.2rem;
+    color: rgb(100, 100, 100);
+    ;
+}
+
+
+.cardMaximo {
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+    border-radius: 1rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardMaximo img {
+    width: 1rem;
+}
+
+.cardMaximo button {
+    border-radius: 50%;
+    padding: 0.8rem;
+    border: none;
+    background-color: #ffe2e2;
+}
+
+.cardMaximo:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease-in-out;
+}
+
+.cardMedia {
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+    border-radius: 1rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardMedia button {
+    border-radius: 50%;
+    padding: 0.8rem;
+    border: none;
+    background-color: #00E5FF20;
+}
+
+.cardMedia img {
+    width: 1rem;
+}
+
+.cardMedia:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease-in-out;
+}
+
+
+.cardMin {
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+    border-radius: 1rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardMin button {
+    border-radius: 50%;
+    padding: 0.8rem;
+    border: none;
+    background-color: #0fb20056;
+}
+
+.cardMin img {
+    width: 1rem;
+}
+
+.cardMin:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease-in-out;
+}
+
+.cardInfo{
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+    border-radius: 1rem;
+    height: 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.textoInfo img{
+    width: 2rem;
+    height: 2rem;
+}
+
+.textoInfo {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.cardInfo:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease-in-out;
+}
+
+
